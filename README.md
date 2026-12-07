@@ -12,7 +12,7 @@ This portfolio showcases my academic projects, technical development, and practi
 
 | Course | Course Number | Focus Area |
 |---|---|---|
-| [Natural Language Processing](./NLP-ITAI2373/) | ITAI 2373 | Language Processing and Text Analysis |
+| [Machine Learning](./NLP-ITAI1371/) | ITAI 2373 | Language Processing and Text Analysis |
 | [Computer Vision](./ComputerVision-ITAI1378/) | ITAI 1378 | Image Processing and Object Detection |
 
 ## Technical Skills and Areas of Study
